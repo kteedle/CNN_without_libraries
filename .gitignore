@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++
+*.so
+*.pyd
+*.dll
+*.obj
+*.exe
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+cnn/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Data
+datasets/
+data/
+*.png
+*.jpg

@@ -1,0 +1,24 @@
+# configs/model_config.yaml
+# Model Configuration
+model:
+  name: "CNN"
+  num_classes: 10  # Will be inferred from dataset
+
+# Training Configuration
+training:
+  epochs: 20
+  batch_size: 32
+  lr: 0.01
+  momentum: 0.9
+  weight_decay: 0.0001
+
+# Dataset Configuration
+dataset:
+  img_size: [32, 32]
+  augmentation: false  # Set to true to enable data augmentation
+
+# Logging
+logging:
+  print_every: 10
+  save_checkpoints: true
+  checkpoint_dir: "checkpoints"
